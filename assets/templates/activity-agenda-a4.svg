@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2480" height="3508" viewBox="0 0 2480 3508">
+  <title>思维流动活动议程模板</title>
+  <desc>A4 竖版可编辑活动议程模板，仅包含活动识别信息、纵向时间轴与三个讨论话题。</desc>
+
+  <defs>
+    <style><![CDATA[
+      .serif { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; }
+      .sans { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .mono { font-family: "SFMono-Regular", "Menlo", "Noto Sans Mono CJK SC", monospace; }
+      .navy { fill: #0C2E78; }
+      .blue { fill: #1768E5; }
+      .body { fill: #344668; }
+      .muted { fill: #74809A; }
+      .itemTitle { fill: #0C2E78; font-size: 52px; font-weight: 650; }
+      .itemMeta { fill: #74809A; font-size: 40px; }
+      .time { fill: #183F9D; font-size: 42px; font-weight: 650; }
+      .topic { fill: #344668; font-size: 46px; font-weight: 550; }
+      .topicMeta { fill: #74809A; font-size: 38px; }
+    ]]></style>
+  </defs>
+
+  <rect width="2480" height="3508" fill="#FAF9F4"/>
+
+  <image x="140" y="116" width="238" height="238"
+         href="activity-agenda-logo.png"
+         preserveAspectRatio="xMidYMid meet"/>
+
+  <rect x="438" y="124" width="12" height="250" rx="6" fill="#1768E5"/>
+  <text x="505" y="250" class="serif navy" font-size="158" font-weight="700" letter-spacing="8">活动议程</text>
+  <text x="510" y="340" class="sans body" font-size="54" font-weight="550">[待补充：活动名称 / 主题]</text>
+
+  <rect x="1640" y="116" width="700" height="300" rx="26"
+        fill="#FFFFFF" stroke="#B9C8EA" stroke-width="4"/>
+  <circle cx="1712" cy="193" r="18" fill="#EC8F72"/>
+  <text x="1760" y="208" class="sans muted" font-size="38">日期</text>
+  <text x="1760" y="263" class="sans navy" font-size="44" font-weight="650">[待补充：日期]</text>
+  <line x1="1688" y1="298" x2="2292" y2="298" stroke="#DCE4F5" stroke-width="3"/>
+  <circle cx="1712" cy="350" r="18" fill="#78A681"/>
+  <text x="1760" y="365" class="sans muted" font-size="38">地点</text>
+  <text x="1905" y="365" class="sans navy" font-size="42" font-weight="600">[待补充：地点]</text>
+
+  <path d="M142 515 C430 460 620 570 890 515 C1280 438 1650 572 2010 505 C2140 480 2250 486 2338 518"
+        fill="none" stroke="#1768E5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="2338" cy="518" r="16" fill="#EC8F72"/>
+
+  <text x="140" y="675" class="serif navy" font-size="72" font-weight="700">当天流程</text>
+  <text x="500" y="673" class="sans muted" font-size="40">请按时间顺序替换各环节</text>
+
+  <line x1="520" y1="785" x2="520" y2="3180" stroke="#B9C8EA" stroke-width="8"/>
+
+  <text x="140" y="874" class="mono time">[HH:MM-HH:MM]</text>
+  <circle cx="520" cy="858" r="30" fill="#FAF9F4" stroke="#1768E5" stroke-width="8"/>
+  <circle cx="520" cy="858" r="12" fill="#1768E5"/>
+  <rect x="620" y="744" width="1718" height="236" rx="28"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="4"/>
+  <rect x="662" y="786" width="112" height="112" rx="22" fill="#183F9D"/>
+  <text x="718" y="864" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="52" font-weight="700">01</text>
+  <text x="834" y="839" class="sans itemTitle">[环节一：签到与开场]</text>
+  <text x="834" y="914" class="sans itemMeta">[待补充：负责人 / 嘉宾]</text>
+
+  <text x="140" y="1173" class="mono time">[HH:MM-HH:MM]</text>
+  <circle cx="520" cy="1157" r="30" fill="#FAF9F4" stroke="#1768E5" stroke-width="8"/>
+  <circle cx="520" cy="1157" r="12" fill="#1768E5"/>
+  <rect x="620" y="1043" width="1718" height="236" rx="28"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="4"/>
+  <rect x="662" y="1085" width="112" height="112" rx="22" fill="#183F9D"/>
+  <text x="718" y="1163" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="52" font-weight="700">02</text>
+  <text x="834" y="1138" class="sans itemTitle">[环节二：主题分享 / 个人介绍]</text>
+  <text x="834" y="1213" class="sans itemMeta">[待补充：分享人 / 引导人]</text>
+
+  <text x="140" y="1496" class="mono time">[HH:MM-HH:MM]</text>
+  <circle cx="520" cy="1480" r="30" fill="#FAF9F4" stroke="#1768E5" stroke-width="8"/>
+  <circle cx="520" cy="1480" r="12" fill="#1768E5"/>
+  <rect x="620" y="1342" width="1718" height="1030" rx="28"
+        fill="#F6F8FF" stroke="#B9C8EA" stroke-width="4"/>
+  <rect x="620" y="1342" width="18" height="1030" rx="9" fill="#1768E5"/>
+  <text x="684" y="1428" class="sans itemTitle">话题讨论</text>
+  <text x="1035" y="1426" class="sans itemMeta">[待补充：讨论总时长 / 引导人]</text>
+
+  <rect x="684" y="1500" width="1588" height="210" rx="24"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="3"/>
+  <rect x="722" y="1548" width="114" height="114" rx="22" fill="#183F9D"/>
+  <text x="779" y="1626" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="54" font-weight="700">1</text>
+  <text x="886" y="1592" class="sans topic">[待补充：讨论话题一]</text>
+  <text x="886" y="1654" class="sans topicMeta">[待补充：主讲人 / 引导人]</text>
+
+  <rect x="684" y="1770" width="1588" height="210" rx="24"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="3"/>
+  <rect x="722" y="1818" width="114" height="114" rx="22" fill="#183F9D"/>
+  <text x="779" y="1896" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="54" font-weight="700">2</text>
+  <text x="886" y="1862" class="sans topic">[待补充：讨论话题二]</text>
+  <text x="886" y="1924" class="sans topicMeta">[待补充：主讲人 / 引导人]</text>
+
+  <rect x="684" y="2040" width="1588" height="210" rx="24"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="3"/>
+  <rect x="722" y="2088" width="114" height="114" rx="22" fill="#183F9D"/>
+  <text x="779" y="2166" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="54" font-weight="700">3</text>
+  <text x="886" y="2132" class="sans topic">[待补充：讨论话题三（如有）]</text>
+  <text x="886" y="2194" class="sans topicMeta">[待补充：主讲人 / 引导人]</text>
+
+  <text x="140" y="2570" class="mono time">[HH:MM-HH:MM]</text>
+  <circle cx="520" cy="2554" r="30" fill="#FAF9F4" stroke="#1768E5" stroke-width="8"/>
+  <circle cx="520" cy="2554" r="12" fill="#78A681"/>
+  <rect x="620" y="2440" width="1718" height="236" rx="28"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="4"/>
+  <rect x="662" y="2482" width="112" height="112" rx="22" fill="#78A681"/>
+  <text x="718" y="2560" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="52" font-weight="700">04</text>
+  <text x="834" y="2535" class="sans itemTitle">[环节四：互动与直接反馈]</text>
+  <text x="834" y="2610" class="sans itemMeta">[待补充：互动方式 / 负责人]</text>
+
+  <text x="140" y="2949" class="mono time">[HH:MM-结束]</text>
+  <circle cx="520" cy="2933" r="30" fill="#FAF9F4" stroke="#1768E5" stroke-width="8"/>
+  <circle cx="520" cy="2933" r="12" fill="#EC8F72"/>
+  <rect x="620" y="2819" width="1718" height="236" rx="28"
+        fill="#FFFFFF" stroke="#DCE4F5" stroke-width="4"/>
+  <rect x="662" y="2861" width="112" height="112" rx="22" fill="#EC8F72"/>
+  <text x="718" y="2939" text-anchor="middle" class="sans" fill="#FFFFFF" font-size="52" font-weight="700">05</text>
+  <text x="834" y="2914" class="sans itemTitle">[环节五：总结、合影与自由交流]</text>
+  <text x="834" y="2989" class="sans itemMeta">[待补充：结束时间 / 后续安排]</text>
+</svg>

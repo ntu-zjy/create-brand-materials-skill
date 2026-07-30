@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌物料生成器"
+  short_description: "基于品牌记忆与活动信息生成统一一致的多渠道活动传播物料"
+  default_prompt: "使用 $create-brand-materials，根据品牌记忆和本次活动信息生成一套跨渠道物料。"
